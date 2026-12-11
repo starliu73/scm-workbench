@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>供应链优化工作台</title>
+<meta name="description" content="需求预测、经济订货批量、ABC-XYZ 分类、供应商评估、牛鞭效应仿真与物流网络选址的一体化供应链优化工具">
+<meta name="theme-color" content="#0d9488">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230d9488'/><path d='M20 62h16l8-24 10 34 8-18h18' fill='none' stroke='white' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="side-brand">
+      <div class="side-logo">SC</div>
+      <div>
+        <div class="side-title">供应链优化工作台</div>
+        <div class="side-sub">Supply Chain Optimizer</div>
+      </div>
+    </div>
+    <nav class="side-nav" id="sideNav">
+      <div class="nav-label">总览</div>
+      <button class="nav-item" data-go="overview"><span class="ic">◈</span>健康度体检</button>
+      <div class="nav-label">需求与库存</div>
+      <button class="nav-item" data-go="forecast"><span class="ic">◢</span>需求预测</button>
+      <button class="nav-item" data-go="inventory"><span class="ic">▣</span>库存优化</button>
+      <button class="nav-item" data-go="abc"><span class="ic">⊞</span>ABC-XYZ 分类</button>
+      <div class="nav-label">供应与网络</div>
+      <button class="nav-item" data-go="supplier"><span class="ic">⬡</span>供应商评估</button>
+      <button class="nav-item" data-go="bullwhip"><span class="ic">∿</span>牛鞭效应仿真</button>
+      <button class="nav-item" data-go="network"><span class="ic">◎</span>网络选址优化</button>
+    </nav>
+    <div class="side-foot">全部计算在浏览器本地完成<br>数据不会上传到任何服务器</div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <h1 id="pageTitle">健康度体检</h1>
+      <span class="crumb" id="pageCrumb">Supply Chain Health Check</span>
+      <div style="flex:1"></div>
+      <button class="btn btn-sm" id="btnTopReset" title="重置全部数据">↺ 重置</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav"></nav>
+
+    <div class="page hidden" id="page-overview"></div>
+    <div class="page hidden" id="page-forecast"></div>
+    <div class="page hidden" id="page-inventory"></div>
+    <div class="page hidden" id="page-abc"></div>
+    <div class="page hidden" id="page-supplier"></div>
+    <div class="page hidden" id="page-bullwhip"></div>
+    <div class="page hidden" id="page-network"></div>
+  </main>
+</div>
+
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
